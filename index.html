@@ -1,0 +1,33 @@
+<!DOCTYPE html><!-- Deklarasi tipe dokumen HTML -->
+<html lang="id"><!-- Elemen utama HTML, dengan atribut bahasa "id" (bahasa Indonesia) -->
+<head>
+  <meta charset="UTF-8"> <!-- Menentukan karakter encoding ke UTF-8 untuk mendukung berbagai karakter -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- Mengatur tampilan agar responsif di perangkat mobile -->
+  <title>Kalkulator Sederhana</title><!-- Elemen Umtuk Judul webside -->
+  <link rel="stylesheet" href="style.css"> <!-- Menghubungkan halaman dengan file CSS eksternal -->
+</head>
+<body>
+<!-- Bagian utama tampilan halaman -->
+  <div class="container"><!-- Elemen pembungkus utama untuk kalkulator -->
+    <h1>Kalkulator Sederhana</h1><!-- Elemen Teks h1\Judul -->
+
+    <label for="angka1">angka pertama</label>
+    <input type="number" id="angka1" placeholder="masukan angka pertama">
+
+    <label for="angka2">angka kedua</label>
+    <input type="number" id="angka2" placeholder="masukan angka kedua">
+
+    <div class="buttons"><!-- Elemen untuk membuat tombol + - x =kalkulator -->
+      <button onclick="hitung('+')">+</button>
+      <button onclick="hitung('-')">-</button>
+      <button onclick="hitung('*')">x</button>
+      <button onclick="hitung('/')">÷</button>
+    </div>
+
+    <h2>Hasil</h2>
+    <div id="hasil">0</div><!-- Untuk menampilkan Hasil -->
+  </div>
+
+  <script src="script.js"></script> <!-- Menghubungkan halaman dengan file JS eksternal -->
+</body>
+</html>
